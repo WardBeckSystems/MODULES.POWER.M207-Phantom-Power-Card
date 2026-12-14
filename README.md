@@ -15,6 +15,8 @@ Ward-Beck Systems M207, 1981|14. Wiki page: [M207 on WBSps.ca](https://wardbecks
 
 **On the WBSps forum (2006|39 - 2014|47):** [3 topics](FORUM.md): what owners and technicians said about it.
 
+**For sale:** [1 listing](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
+
 ## Circuit description
 
 From [1982 - M207 - Phantom Power Card (2).pdf](MANUALS/1982%20-%20M207%20-%20Phantom%20Power%20Card%20(2).pdf) pages 2-7 (read by OCR; check against the pages). As data: [`CircuitDescription.json`](CircuitDescription.json).
