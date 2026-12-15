@@ -13,6 +13,6 @@ _Ward Beck M207 phantom power card_
 
 I used this with some ward beck module I had a while ago and sold. let me know if you got any questions.
 
-![M207 - Phantom Power Card - 84555163 - 01.jpg](<M207 - Phantom Power Card - 84555163 - 01.jpg>)
-![M207 - Phantom Power Card - 84555163 - 02.jpg](<M207 - Phantom Power Card - 84555163 - 02.jpg>)
-![M207 - Phantom Power Card - 84555163 - 03.jpg](<M207 - Phantom Power Card - 84555163 - 03.jpg>)
+![M207 - Phantom Power Card - 84555163 - 01.jpg](<84555163 - 01.jpg>)
+![M207 - Phantom Power Card - 84555163 - 02.jpg](<84555163 - 02.jpg>)
+![M207 - Phantom Power Card - 84555163 - 03.jpg](<84555163 - 03.jpg>)
